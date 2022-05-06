@@ -1,3 +1,5 @@
 # Swallowtail Climate Change Wiki
 
 Information about the project using species distribution modeling to assess potential impacts of global climate change on geographic patterns of species diversity
+
+[Manuscript](https://docs.google.com/document/d/1pfZ0E0B9MEVLa05V4XoZagT9c6CFaOjxmz1qqkDKKsE/edit?usp=sharing), 
