@@ -19,7 +19,7 @@ Fair. We'll go into more detail. The important thing is that you can't really br
 2. Open the file functions/run_glm.R.
 3. Save As... and replace "glm" with a brief name (acronym) of the species distribution modeling method to use. For example, if you were to use a generalized additive model, you would rename the file run_gam.R.
 4. Review the function definition before changing anything.
-    1. Note the arguments that are defined in the function call. For `run_glm()`, there are three arguments: `full_data`, `predictors`, `verbose`. The last one, `verbose` has a default value of `TRUE`, which means users do not need to specify a value when calling this function, as long as they are OK with `verbose = TRUE`.
+    1. Note the arguments that are defined in the function call. For `run_glm()`, there are two arguments: `full_data` and `verbose`. The last one, `verbose` has a default value of `TRUE`, which means users do not need to specify a value when calling this function, as long as they are OK with `verbose = TRUE`.
     2. The function starts by loading libraries with the `require()` function. You may need to update which libraries are loaded based on the SDM method you are implementing. You will most likely need at least the dplyr and dismo libraries. 
     3. Following the library loading, there is a series of data checks to make sure the data.frame passed to the `data` argument has the right columns. This section should not need to change.
     4. Next is the segmentation of the data into a training set (usually 80% of the data) and a testing set (20%). This also should not need to change.
@@ -40,6 +40,8 @@ Time for testing. The best way to do this is to clear out your workspace (I use 
 
 ## What kind of world do you live in?
 
-Ha! No errors. Right.
+Ha! No errors? Right.
 
-What is most likely to happen is when you try to run the function you just wrote.
+Most likely, when you tried to run your new function, some error pops up. This is fun of writing new functions - they rarely work right of the bat. The way I debug functions is to basically treat them like any other script I write. The first thing you will need to do is make sure all those arguments the function requires (in our case, probably `full_data` and `verbose`). If you already ran your test script up to this point, we know that we already have a `full_data` object with all the right columns in memory. You can head to the console and type `verbose <- TRUE` to make sure there is a `verbose` object in memory.
+
+Now, just like you did with your test-SDM script, step through the function, line by line, running each line _after_ the function definition line (the one that would look something like `run_gam <- function(full_data, verbose = TRUE)`). Use this process to identify where, exactly, the error in your function occurs. If you can fix it, awesome! If you get stuck, drop a comment in the function script that starts `# TODO:` and has an explanation of the error. _Then_ make a new issue on GitHub with a brief title of the problem (e.g. "GAM SDM function throws "Error in eval(predvars..." and in the description of the issue, at me (i.e. somewhere in the description, include "@jcoliver").
