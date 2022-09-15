@@ -36,7 +36,7 @@ Fair. We'll go into more detail. The important thing is that you can't really br
 4. The rest of the changes are only to messaging, variable names (e.g. `glm_model` would become `gam_model`), and the name of the function you just wrote (e.g. `run_glm` to `run_gam`).
 5. Make sure you save your file.
 
-Time for testing. The best way to do this is to clear out your workspace (I use `rm(list = ls())`, but that's pretty draconian then step through your test script (e.g. test-SDM-gam.R), running each line one at a time. Ideally it should run without errors.
+Time for testing. The best way to do this is to clear out your workspace (I use `rm(list = ls())`, but that is pretty draconian) then step through your test script (e.g. test-SDM-gam.R), running each line one at a time. Ideally it should run without errors.
 
 ## What kind of world do you live in?
 
