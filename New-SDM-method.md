@@ -18,7 +18,7 @@ Fair. We'll go into more detail. The important thing is that you can't really br
 1. Clone this repository so you have a copy on your computer (or pull latest if you already have a copy).
 2. Open the file functions/run_glm.R.
 3. Save As... and replace "glm" with a brief name (acronym) of the species distribution modeling method to use. For example, if you were to use a generalized additive model, you would rename the file run_gam.R.
-4. Review the function definition before changing anything.
+4. Review the function and only change what you need to change.
     1. Note the arguments that are defined in the function call. For `run_glm()`, there are two arguments: `full_data` and `verbose`. The last one, `verbose` has a default value of `TRUE`, which means users do not need to specify a value when calling this function, as long as they are OK with `verbose = TRUE`.
     2. The function starts by loading libraries with the `require()` function. You may need to update which libraries are loaded based on the SDM method you are implementing. You will most likely need at least the dplyr and dismo libraries. 
     3. Following the library loading, there is a series of data checks to make sure the data.frame passed to the `data` argument has the right columns. This section should not need to change.
