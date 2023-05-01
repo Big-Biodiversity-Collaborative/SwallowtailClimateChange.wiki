@@ -7,7 +7,7 @@ Information about the project using species distribution modeling to assess pote
 + [Zotero Library](https://www.zotero.org/groups/4678934/swallowtailclimatechange/library)
 
 + [2021 Career Grant](https://docs.google.com/document/d/18P15z0OofTSOYMx7-EeCt9-EzqLSZfDvi2QPz-yYJWo/edit?usp=sharing)
-+ [2023 Career Grant]
++ [2023 Career Grant]()
 
 + [Inspiration poster: _scroll to zebra finch_](https://www.animateyour.science/post/best-examples-of-scientific-posters)
 
@@ -16,6 +16,6 @@ Information about the project using species distribution modeling to assess pote
 + [2022 ESA poster Katy](https://docs.google.com/presentation/d/1zgxiDgSyIZ_rWNPqVZsn_TzwV_hFTRBvbL88Db2OC7A/edit?usp=sharing)
 + [2022 Poster Figures](https://docs.google.com/presentation/d/1hRYNG0CZzNRyh1Pseb2kuDyBWPsO8bp4EL45JrC7u8w/edit?usp=sharing) 
 
-+ [2023 International Conference on Pollinator Biology, Policy and Health] 
++ [2023 International Conference on Pollinator Biology, Policy and Health, Finish Target May 29](https://docs.google.com/presentation/d/1H0gzGjZnJcbBD_GchsFns-HypaZ0ag6edHurtFi5tJQ/edit?usp=sharing) 
 
 
